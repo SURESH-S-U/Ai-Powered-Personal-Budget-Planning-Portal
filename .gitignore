@@ -1,0 +1,17 @@
+# Dependency directories
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables
+.env
+server/.env
+client/.env
+
+# Build folders
+client/build/
+client/dist/
+
+# OS files
+.DS_Store
+Thumbs.db
